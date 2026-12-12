@@ -6,9 +6,11 @@
 
 [**开始测试 →**](https://shikanon.github.io/relationship-personality-test/) · [下载离线 HTML](https://github.com/shikanon/relationship-personality-test/raw/refs/heads/main/docs/index.html) · [自定义题库](src/data/questions.json)
 
-| 选择最像你的反应 | 查看主导人格 | 探索十二系分布 |
-| :---: | :---: | :---: |
-| ![亲密关系情境选择题](docs/images/question-mobile.jpg) | ![守护系结果示例](docs/images/report-mobile.jpg) | ![十二系人格雷达图](docs/images/radar-mobile.jpg) |
+| 滑动浏览十二系 | 选择最像你的反应 | 查看主导人格 | 探索十二系分布 |
+| :---: | :---: | :---: | :---: |
+| ![守护系双天鹅卡牌](docs/images/home-mobile.jpg) | ![亲密关系情境选择题](docs/images/question-mobile.jpg) | ![依赖系结果示例](docs/images/report-mobile.jpg) | ![十二系人格雷达图](docs/images/radar-mobile.jpg) |
+
+首页左右滑动或点击箭头即可预览卡牌，浏览顺序不影响计分。修改系名或卡面短句时，请同步替换 [对应插画](src/art)，文字已绘在图中。
 
 **No account. No backend.** A Chinese-language relationship personality quiz built with React and Vite. Explore 12 traits, resume locally, and export a PNG card. The entire quiz runs offline in [one HTML file](docs/index.html). For entertainment only.
 

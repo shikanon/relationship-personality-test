@@ -7,6 +7,7 @@ import React, {
 } from "react";
 import { score, systems, systemByKey } from "./quiz.js";
 import { drawRadar, drawSpectrum } from "./charts.js";
+import { cardArt } from "./cardArt.js";
 import { Brand } from "./Brand.jsx";
 import { ResultActions } from "./ResultActions.jsx";
 
@@ -89,6 +90,7 @@ function Hero({ ranked, onDetail }) {
       <div className="hero-inner">
         <Brand />
         <p className="result-label">你 的 结 果</p>
+        <img className="result-art" src={cardArt(main.key)} alt="" />
         <h1
           className="result-main"
           ref={heading}

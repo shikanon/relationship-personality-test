@@ -1,3 +1,4 @@
+import { cardArt } from "./cardArt.js";
 import { systems } from "./quiz.js";
 
 function rgbaOf(hex, a) {
@@ -53,7 +54,7 @@ export function drawSpectrum(canvas, ranked) {
     '-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif';
 
   // 基线
-  ctx.strokeStyle = "rgba(128,63,35,.16)";
+  ctx.strokeStyle = "rgba(88,66,120,.16)";
   ctx.lineWidth = 1;
   ctx.beginPath();
   ctx.moveTo(padL - 4, bottom + 0.5);
@@ -66,7 +67,7 @@ export function drawSpectrum(canvas, ranked) {
     const cx = padL + slot * i + slot / 2;
 
     // 浅色轨道
-    ctx.fillStyle = "rgba(178,78,40,.05)";
+    ctx.fillStyle = "rgba(138,99,184,.05)";
     roundRectPath(ctx, cx - 5, top - 6, 10, bottom - top + 6, 5);
     ctx.fill();
 
@@ -107,7 +108,7 @@ export function drawSpectrum(canvas, ranked) {
       ctx.fillStyle = s.color;
       ctx.fillText(s.name, lx, ly);
       ctx.font = "500 10.5px " + font;
-      ctx.fillStyle = "rgba(104,53,27,.66)";
+      ctx.fillStyle = "rgba(90,72,116,.66)";
       ctx.fillText(v + "%", lx, ly + 14);
     }
   });
@@ -149,10 +150,10 @@ function radar(ctx, ranked, poster = false) {
   ctx.lineWidth = poster ? 1.6 : 1;
   for (let ring = 1; ring <= 4; ring++) {
     polygon(() => (radius * ring) / 4);
-    ctx.strokeStyle = rgbaOf("#884427", ring === 4 ? 0.22 : 0.1);
+    ctx.strokeStyle = rgbaOf("#584278", ring === 4 ? 0.22 : 0.1);
     ctx.stroke();
   }
-  ctx.strokeStyle = rgbaOf("#884427", 0.09);
+  ctx.strokeStyle = rgbaOf("#584278", 0.09);
   ctx.beginPath();
   data.forEach((_, i) => {
     ctx.moveTo(0, 0);
@@ -161,9 +162,9 @@ function radar(ctx, ranked, poster = false) {
   ctx.stroke();
   const length = (row) => (radius * row.pct) / 100;
   polygon(length);
-  ctx.fillStyle = rgbaOf("#d77046", 0.16);
+  ctx.fillStyle = rgbaOf("#8b4a6b", 0.16);
   ctx.fill();
-  ctx.strokeStyle = "#b74f37";
+  ctx.strokeStyle = "#8a63b8";
   ctx.lineWidth = poster ? 3 : 1.8;
   ctx.stroke();
 
@@ -172,18 +173,18 @@ function radar(ctx, ranked, poster = false) {
     const main = ranked[0].key === row.key;
     ctx.beginPath();
     ctx.arc(...point(i, length(row)), poster ? 4.5 : 3, 0, Math.PI * 2);
-    ctx.fillStyle = poster && !main ? "#b74f37" : row.color;
+    ctx.fillStyle = poster && !main ? "#8a63b8" : row.color;
     ctx.fill();
     const [x, y] = point(i, radius + (poster ? 48 : 28));
     ctx.textAlign =
       poster && Math.abs(x) > 1 ? (x > 0 ? "left" : "right") : "center";
     ctx.font = (poster ? (main ? "900 31px " : "600 26px ") : "11px ") + font;
-    ctx.fillStyle = poster && !main ? "#785645" : row.color;
+    ctx.fillStyle = poster && !main ? "#6e6380" : row.color;
     ctx.fillText(row.name, x, y);
   });
   if (!poster) {
     ctx.setLineDash([3, 5]);
-    ctx.strokeStyle = rgbaOf("#a36041", 0.32);
+    ctx.strokeStyle = rgbaOf("#786096", 0.32);
     ctx.lineWidth = 1;
     for (let i = 0; i < data.length; i += 2) {
       ctx.beginPath();
@@ -202,7 +203,7 @@ export function drawRadar(canvas, ranked) {
   radar(ctx, ranked);
 }
 
-export function posterImage(ranked) {
+export async function posterImage(ranked) {
   const [main, second, third] = ranked;
   const canvas = document.createElement("canvas");
   const w = (canvas.width = 1080);
@@ -212,14 +213,14 @@ export function posterImage(ranked) {
     ctx.fillStyle = fill;
     ctx.fillRect(0, 0, w, h);
   }
-  paint("#fff1df");
+  paint("#f0e8f9");
   const glow = ctx.createRadialGradient(w / 2, 375, 60, w / 2, 375, 760);
   glow.addColorStop(0, "#ffffffc7");
   glow.addColorStop(1, "#ffffff00");
   paint(glow);
   const shade = ctx.createLinearGradient(0, h * 0.62, 0, h);
-  shade.addColorStop(0, "#ffdaad00");
-  shade.addColorStop(1, "#f2b4858c");
+  shade.addColorStop(0, "#d6c4e800");
+  shade.addColorStop(1, "#c8b0e08c");
   paint(shade);
 
   function label(text, y, size, color, weight = 600, gap = 0) {
@@ -229,37 +230,41 @@ export function posterImage(ranked) {
     ctx.fillStyle = color;
     ctx.fillText(text, w / 2, y, w - 88);
   }
-  label("情感人设 · 十二系", 118, 34, "#905338", 600, 8);
-  ctx.fillStyle = "#90533859";
-  ctx.fillRect(390, 164, 300, 2);
-  label("你 的 结 果", 246, 30, "#985f48", 500, 10);
-  label(main.name, 400, 152, main.color, 900);
-  label(main.tag, 478, 42, "#53352c", 500);
-
-  ctx.font = "900 190px " + font;
-  const digits = ctx.measureText(String(main.pct)).width;
-  ctx.font = "600 64px " + font;
-  const left = (w - digits - 12 - ctx.measureText("%").width) / 2;
-  ctx.fillStyle = "#985f48";
-  ctx.textAlign = "left";
-  ctx.fillText("%", left + digits + 12, 668);
-  ctx.font = "900 190px " + font;
-  ctx.fillStyle = main.color;
-  ctx.fillText(String(main.pct), left, 668);
-
+  const image = new Image();
+  image.src = cardArt(main.key);
+  await image.decode();
+  label("情感人设 · 十二系", 92, 38, "#633b74", 600, 8);
   ctx.save();
-  ctx.translate(w / 2, 985);
+  ctx.shadowColor = "#4c245343";
+  ctx.shadowBlur = 38;
+  ctx.shadowOffsetY = 22;
+  ctx.fillStyle = "#fff8f3";
+  roundRectPath(ctx, 270, 145, 540, 849, 38);
+  ctx.fill();
+  ctx.restore();
+  ctx.save();
+  roundRectPath(ctx, 270, 145, 540, 849, 38);
+  ctx.clip();
+  ctx.drawImage(image, 270, 145, 540, 849);
+  ctx.restore();
+  ctx.save();
+  ctx.translate(790, 1202);
+  ctx.scale(0.74, 0.74);
   radar(ctx, ranked, true);
   ctx.restore();
-  label(
-    `辅人格  ${second.name} ${second.pct}%   ·   ${third.name} ${third.pct}%`,
-    1298,
-    33,
-    "#694539",
+  ctx.textAlign = "left";
+  ctx.fillStyle = main.color;
+  ctx.letterSpacing = "0px";
+  ctx.font = "700 55px " + font;
+  ctx.fillText(main.name + "  " + main.pct + "%", 96, 1135);
+  ctx.fillStyle = "#695173";
+  ctx.font = "500 34px " + font;
+  ctx.fillText(
+    "辅人格一    " + second.name + "  " + second.pct + "%",
+    96,
+    1230,
   );
-  ctx.fillStyle = "#9053384d";
-  ctx.fillRect(370, 1324, 340, 2);
-  label("情感人设 · 十二系", 1384, 28, "#905338", 600, 5);
+  ctx.fillText("辅人格二    " + third.name + "  " + third.pct + "%", 96, 1300);
   return new Promise((resolve, reject) => {
     canvas.toBlob((blob) => {
       if (blob) resolve(blob);

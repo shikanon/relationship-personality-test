@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   build: {
+    assetsInlineLimit: 5000000,
     outDir: "dist/client",
   },
   optimizeDeps: {

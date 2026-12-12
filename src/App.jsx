@@ -4,6 +4,8 @@ import { loadSession, saveSession } from "./session.js";
 import { Brand } from "./Brand.jsx";
 import { Report } from "./Report.jsx";
 
+import { Deck } from "./Deck.jsx";
+
 const total = questions.length;
 
 function Home({ done, start, resume, reset }) {
@@ -11,26 +13,13 @@ function Home({ done, start, resume, reset }) {
     <main className="page" id="page-home">
       <div className="wrap">
         <Brand />
-        <h1 className="home-title">你属于哪一系的情感人设？</h1>
-        <p className="home-sub">
-          {total} 道题 · 约 5 分钟 · {systems.length} 系人格坐标
-        </p>
-        <div className="systems-grid">
-          {systems.map(({ key, color, name }) => (
-            <div
-              key={key}
-              className="sys-card"
-              style={{
-                "--c": color,
-                "--cbg": color + "1c",
-                "--cbd": color + "4d",
-              }}
-            >
-              <span className="sys-dot" />
-              <span className="sys-name">{name}</span>
-            </div>
-          ))}
-        </div>
+        <h1 className="home-title" aria-label="你属于哪一系的情感人设？">
+          你属于哪一系的
+          <br />
+          情感人设？
+        </h1>
+        <Deck />
+        {!done && <p className="home-sub">{total} 道题 · 约 5 分钟</p>}
         {done ? (
           <div className="resume">
             <p className="resume-text">
@@ -47,7 +36,7 @@ function Home({ done, start, resume, reset }) {
           </div>
         ) : (
           <button className="btn-start" onClick={start}>
-            开 始 测 试
+            开始测试
           </button>
         )}
       </div>
