@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+.env*
+*.log
+qa/
+design-qa.md
+AGENTS.md
+情感人设-十二系.html

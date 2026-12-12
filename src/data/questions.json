@@ -1,0 +1,482 @@
+[
+  {
+    "id": "gravity-1",
+    "text": "对方突然变得很冷淡，你的第一反应是？",
+    "options": [
+      {"text": "一定要问清楚，不能不明不白", "scores": {"gravity": 3, "mine": 2}},
+      {"text": "给彼此一点时间，先不打扰对方", "scores": {"sober": 2, "buoyancy": 1}},
+      {"text": "先观察几天，看对方主动不主动", "scores": {"deepsea": 2, "moon": 1}},
+      {"text": "直接说出来：我们之间有问题", "scores": {"gravity": 2, "sober": 2}}
+    ]
+  },
+  {
+    "id": "buoyancy-1",
+    "text": "对方想每天都和你聊天，你会怎么做？",
+    "options": [
+      {"text": "可以啊，聊天又不耽误什么", "scores": {"rely": 2, "gravity": 1}},
+      {"text": "看心情，不一定每天都聊", "scores": {"buoyancy": 3, "light": 1}},
+      {"text": "会有点压力，需要自己的空间", "scores": {"buoyancy": 2, "sober": 2}},
+      {"text": "尽量配合对方，但久了会累", "scores": {"guard": 2, "rely": 1}}
+    ]
+  },
+  {
+    "id": "wave-1",
+    "text": "你常常觉得对方听不懂你的点吗？",
+    "options": [
+      {"text": "是，经常鸡同鸭讲说不通", "scores": {"wave": 3, "deepsea": 1}},
+      {"text": "还好，我会慢慢去解释", "scores": {"sober": 2, "guard": 1}},
+      {"text": "干脆就懒得再解释什么", "scores": {"aochen": 2, "deepsea": 1}},
+      {"text": "换个人聊，总会有人懂", "scores": {"light": 2, "buoyancy": 1}}
+    ]
+  },
+  {
+    "id": "deepsea-1",
+    "text": "自己情绪不好的时候，你通常会？",
+    "options": [
+      {"text": "一个人待着，谁也不说", "scores": {"deepsea": 3, "aochen": 1}},
+      {"text": "找信任的人说上一点", "scores": {"guard": 1, "rely": 1}},
+      {"text": "表现明显点，等对方发现", "scores": {"mine": 2, "yujiao": 2}},
+      {"text": "转移注意力，很快就好", "scores": {"buoyancy": 2, "light": 1}}
+    ]
+  },
+  {
+    "id": "moon-1",
+    "text": "你更常在一天中的什么时候想起某个人？",
+    "options": [
+      {"text": "夜深人静的时候最多", "scores": {"moon": 3, "deepsea": 1}},
+      {"text": "看到某个有趣瞬间时", "scores": {"wave": 2, "buoyancy": 1}},
+      {"text": "对方不在身边的时候", "scores": {"rely": 2, "gravity": 1}},
+      {"text": "忙完手头一切之后", "scores": {"sober": 2, "guard": 1}}
+    ]
+  },
+  {
+    "id": "mine-1",
+    "text": "对方的哪句话最容易让你不舒服？",
+    "options": [
+      {"text": "一句“你想多了”最扎心", "scores": {"mine": 3, "gravity": 1}},
+      {"text": "一句“随便你”让人难受", "scores": {"mine": 2, "aochen": 2}},
+      {"text": "一句“我很忙”听着疏远", "scores": {"rely": 2, "deepsea": 1}},
+      {"text": "其实还好，我不太在意", "scores": {"buoyancy": 2, "sober": 2}}
+    ]
+  },
+  {
+    "id": "yujiao-1",
+    "text": "在一段关系里，你更容易变成哪一种？",
+    "options": [
+      {"text": "离不开对方的那一个", "scores": {"yujiao": 3, "rely": 2}},
+      {"text": "被对方离不开的那一个", "scores": {"guard": 2, "gravity": 1}},
+      {"text": "随时都能抽身的那一个", "scores": {"buoyancy": 2, "sober": 2}},
+      {"text": "得看对方给了我什么感觉", "scores": {"wave": 1, "light": 1}}
+    ]
+  },
+  {
+    "id": "aochen-1",
+    "text": "明明心里很在意对方，你却会怎么做？",
+    "options": [
+      {"text": "表面上装作完全无所谓", "scores": {"aochen": 3, "deepsea": 1}},
+      {"text": "用开玩笑的方式带过去", "scores": {"light": 2, "wave": 1}},
+      {"text": "干脆就直接说出来", "scores": {"gravity": 2, "sober": 1}},
+      {"text": "什么都不说，用行动表示", "scores": {"guard": 2, "moon": 1}}
+    ]
+  },
+  {
+    "id": "sober-1",
+    "text": "当你喜欢上一个人时，你会先做什么？",
+    "options": [
+      {"text": "先观察判断，值不值得", "scores": {"sober": 3, "aochen": 1}},
+      {"text": "跟着自己的感觉走", "scores": {"gravity": 2, "wave": 1}},
+      {"text": "先慢慢地去了解对方", "scores": {"deepsea": 2, "moon": 1}},
+      {"text": "先靠近对方，之后再说", "scores": {"light": 2, "buoyancy": 1}}
+    ]
+  },
+  {
+    "id": "guard-1",
+    "text": "得知对方生病了，你通常会怎么做？",
+    "options": [
+      {"text": "立刻安排，买药送饭上门", "scores": {"guard": 3, "rely": 1}},
+      {"text": "先简单地问候几句", "scores": {"sober": 2, "buoyancy": 1}},
+      {"text": "陪着对方，但不擅长表达", "scores": {"deepsea": 2, "moon": 1}},
+      {"text": "看情况，忙的话就晚点", "scores": {"buoyancy": 2, "light": 1}}
+    ]
+  },
+  {
+    "id": "rely-1",
+    "text": "当你自己一个人待着的时候，你会？",
+    "options": [
+      {"text": "会很想找个人说说话", "scores": {"rely": 3, "yujiao": 1}},
+      {"text": "其实还挺享受这种状态", "scores": {"buoyancy": 2, "sober": 2}},
+      {"text": "安安静静地做自己的事", "scores": {"sober": 2, "guard": 1}},
+      {"text": "会忍不住想很多的事情", "scores": {"deepsea": 2, "moon": 1}}
+    ]
+  },
+  {
+    "id": "light-1",
+    "text": "你对于“认真谈恋爱”这件事怎么看？",
+    "options": [
+      {"text": "顺其自然，不太刻意", "scores": {"light": 3, "buoyancy": 1}},
+      {"text": "其实心里看得很重", "scores": {"gravity": 2, "guard": 1}},
+      {"text": "心里其实有点害怕", "scores": {"mine": 2, "deepsea": 1}},
+      {"text": "要看遇到的人是谁", "scores": {"wave": 2, "sober": 1}}
+    ]
+  },
+  {
+    "id": "gravity-2",
+    "text": "喜欢一个人时，你更倾向于怎么做？",
+    "options": [
+      {"text": "保持自己的节奏，喜欢归喜欢", "scores": {"buoyancy": 2, "sober": 2}},
+      {"text": "默默关注对方，再慢慢靠近", "scores": {"deepsea": 2, "moon": 2}},
+      {"text": "用照顾对方的方式去表达", "scores": {"guard": 3, "gravity": 1}},
+      {"text": "想让对方知道，最好天天见面", "scores": {"gravity": 3, "rely": 2}}
+    ]
+  },
+  {
+    "id": "buoyancy-2",
+    "text": "在你心里，理想的恋爱距离是怎样的？",
+    "options": [
+      {"text": "各自忙碌，偶尔见一面", "scores": {"buoyancy": 3, "sober": 2}},
+      {"text": "保持联系，但别太频繁", "scores": {"buoyancy": 2, "wave": 1}},
+      {"text": "像朋友一样自然相处就好", "scores": {"light": 2, "buoyancy": 1}},
+      {"text": "每天都想和对方黏在一起", "scores": {"gravity": 2, "rely": 3}}
+    ]
+  },
+  {
+    "id": "wave-2",
+    "text": "你平时的聊天风格更接近哪一种？",
+    "options": [
+      {"text": "一句话就能把事情说清楚", "scores": {"sober": 2, "aochen": 1}},
+      {"text": "很少会主动开口说话", "scores": {"deepsea": 2, "moon": 2}},
+      {"text": "看对方是谁再决定说不说", "scores": {"guard": 1, "buoyancy": 2}},
+      {"text": "跳来跳去，想到什么说什么", "scores": {"wave": 3, "light": 1}}
+    ]
+  },
+  {
+    "id": "deepsea-2",
+    "text": "对喜欢的人，你表达感情的方式是？",
+    "options": [
+      {"text": "偶尔说一句，平时不提", "scores": {"deepsea": 3, "aochen": 1}},
+      {"text": "会一直说，怕对方不知道", "scores": {"gravity": 2, "rely": 2}},
+      {"text": "开玩笑地讲，不太认真", "scores": {"light": 2, "wave": 1}},
+      {"text": "做得永远比说出来的多", "scores": {"guard": 3, "deepsea": 1}}
+    ]
+  },
+  {
+    "id": "moon-2",
+    "text": "你的温柔，通常会用哪种方式出现？",
+    "options": [
+      {"text": "很直接，会直接说出来", "scores": {"gravity": 2, "guard": 2}},
+      {"text": "全都悄悄藏在行动里面", "scores": {"guard": 3, "moon": 1}},
+      {"text": "看对象，不一定会给", "scores": {"aochen": 2, "sober": 1}},
+      {"text": "不明显，只有懂的人看见", "scores": {"moon": 3, "deepsea": 1}}
+    ]
+  },
+  {
+    "id": "mine-2",
+    "text": "自己生气的时候，你通常会怎么做？",
+    "options": [
+      {"text": "先沉默，等对方发现", "scores": {"mine": 3, "aochen": 1}},
+      {"text": "假装没事，其实很在意", "scores": {"mine": 2, "yujiao": 2}},
+      {"text": "转移注意力，自己消化", "scores": {"buoyancy": 2, "deepsea": 1}},
+      {"text": "当场就把话说明白了", "scores": {"gravity": 2, "sober": 1}}
+    ]
+  },
+  {
+    "id": "yujiao-2",
+    "text": "对方认真对你说“我需要你”，你会？",
+    "options": [
+      {"text": "会尽自己所能去做到", "scores": {"guard": 3, "gravity": 1}},
+      {"text": "会觉得有一点压力", "scores": {"buoyancy": 2, "sober": 1}},
+      {"text": "笑一下，没太当回事", "scores": {"light": 2, "aochen": 1}},
+      {"text": "心里一下子就软下来", "scores": {"yujiao": 3, "rely": 2}}
+    ]
+  },
+  {
+    "id": "aochen-2",
+    "text": "在被人夸的时候，你会怎么反应？",
+    "options": [
+      {"text": "大大方方地接受下来", "scores": {"buoyancy": 2, "sober": 2}},
+      {"text": "会觉得有点不好意思", "scores": {"moon": 2, "deepsea": 1}},
+      {"text": "会怀疑对方是不是有目的", "scores": {"mine": 2, "sober": 1}},
+      {"text": "嘴上否认，心里却高兴", "scores": {"aochen": 3, "yujiao": 1}}
+    ]
+  },
+  {
+    "id": "sober-2",
+    "text": "关系出问题的时候，你更倾向于怎么做？",
+    "options": [
+      {"text": "先安抚好双方的情绪", "scores": {"guard": 2, "rely": 1}},
+      {"text": "直接摊开来把话说清楚", "scores": {"gravity": 2, "mine": 1}},
+      {"text": "先躲一躲，好好想一想", "scores": {"deepsea": 2, "moon": 1}},
+      {"text": "冷静下来，分析原因", "scores": {"sober": 3, "aochen": 1}}
+    ]
+  },
+  {
+    "id": "guard-2",
+    "text": "在一段关系里，你更常扮演什么样的角色？",
+    "options": [
+      {"text": "被对方照顾的那个", "scores": {"rely": 2, "yujiao": 2}},
+      {"text": "彼此平等的那个", "scores": {"sober": 2, "buoyancy": 1}},
+      {"text": "看对方是谁再决定", "scores": {"wave": 1, "light": 1}},
+      {"text": "照顾对方的那个角色", "scores": {"guard": 3, "gravity": 1}}
+    ]
+  },
+  {
+    "id": "rely-2",
+    "text": "在关系里，你更希望对方是怎样的？",
+    "options": [
+      {"text": "给彼此都留一点空间", "scores": {"buoyancy": 2, "sober": 1}},
+      {"text": "稳定、可靠、不飘忽", "scores": {"guard": 2, "gravity": 1}},
+      {"text": "有趣一点、鲜活一点", "scores": {"wave": 2, "light": 1}},
+      {"text": "能主动一点来找你", "scores": {"rely": 3, "gravity": 1}}
+    ]
+  },
+  {
+    "id": "light-2",
+    "text": "在一段关系里，你最害怕的是什么？",
+    "options": [
+      {"text": "被喜欢的人冷落掉", "scores": {"rely": 2, "gravity": 1}},
+      {"text": "被对方一眼完全看透", "scores": {"deepsea": 2, "aochen": 1}},
+      {"text": "自己的真心被别人辜负", "scores": {"mine": 2, "guard": 1}},
+      {"text": "被一段关系困住手脚", "scores": {"light": 3, "buoyancy": 1}}
+    ]
+  },
+  {
+    "id": "gravity-3",
+    "text": "你很喜欢一个人，但暂时不想让对方察觉。你更可能是？",
+    "options": [
+      {"text": "干脆收起心思，先把自己的事做好", "scores": {"buoyancy": 2, "sober": 2}},
+      {"text": "反复试探，等对方先开口", "scores": {"mine": 2, "aochen": 2}},
+      {"text": "憋着不说，但会把对方提过的事一件件做到", "scores": {"gravity": 3, "guard": 1}},
+      {"text": "忍不住，会找借口给对方一个信号", "scores": {"gravity": 2, "aochen": 1}}
+    ]
+  },
+  {
+    "id": "buoyancy-3",
+    "text": "对方有一阵没回你消息，你的实际状态更接近？",
+    "options": [
+      {"text": "会一直看手机", "scores": {"rely": 3, "mine": 1}},
+      {"text": "嘴上说没事，心里不太舒服", "scores": {"aochen": 2, "mine": 1}},
+      {"text": "该干嘛干嘛，等它自己回来", "scores": {"buoyancy": 3, "sober": 1}},
+      {"text": "会想起，但不影响手头的事", "scores": {"buoyancy": 2, "sober": 1}}
+    ]
+  },
+  {
+    "id": "wave-3",
+    "text": "你和人聊天，更常出现哪种情况？",
+    "options": [
+      {"text": "我尽量说得清楚，避免误会", "scores": {"sober": 2, "guard": 1}},
+      {"text": "我不太在意对方听不听得懂", "scores": {"light": 2, "buoyancy": 1}},
+      {"text": "我讲得绕，对方大多听不太懂", "scores": {"wave": 2, "deepsea": 1}},
+      {"text": "我话不多，但愿意听的人能听懂", "scores": {"wave": 3, "moon": 1}}
+    ]
+  },
+  {
+    "id": "deepsea-3",
+    "text": "你难过的时候，别人一般什么时候才知道？",
+    "options": [
+      {"text": "我会主动说，不想憋着", "scores": {"gravity": 2, "rely": 1}},
+      {"text": "除非对方问得准，否则我不说", "scores": {"deepsea": 2, "moon": 1}},
+      {"text": "很久以后才知道，或者一直不知道", "scores": {"deepsea": 3, "aochen": 1}},
+      {"text": "当天就能看出来", "scores": {"wave": 2, "mine": 2}}
+    ]
+  },
+  {
+    "id": "moon-3",
+    "text": "你关心一个人，最常是什么样子？",
+    "options": [
+      {"text": "想起来就联系一下", "scores": {"wave": 2, "light": 1}},
+      {"text": "心里挂着，但不一定行动", "scores": {"moon": 2, "deepsea": 1}},
+      {"text": "记得对方随口说过的小事，悄悄做到", "scores": {"moon": 3, "guard": 1}},
+      {"text": "会直接问、直接帮", "scores": {"guard": 3, "gravity": 1}}
+    ]
+  },
+  {
+    "id": "mine-3",
+    "text": "有些话你听进去了，但不会说出来。更接近？",
+    "options": [
+      {"text": "装作不在意，其实记住了", "scores": {"mine": 2, "yujiao": 1}},
+      {"text": "听听就过，不往心里放", "scores": {"buoyancy": 2, "light": 1}},
+      {"text": "嘴上不提，之后对这个人会淡一点", "scores": {"mine": 3, "aochen": 1}},
+      {"text": "当场就把话说清楚", "scores": {"gravity": 2, "sober": 1}}
+    ]
+  },
+  {
+    "id": "yujiao-3",
+    "text": "你担心对方不需要你时，会怎么处理这种担心？",
+    "options": [
+      {"text": "冷静下来想清楚再说", "scores": {"sober": 2, "aochen": 1}},
+      {"text": "会先把距离拉开一点", "scores": {"buoyancy": 2, "light": 1}},
+      {"text": "不说，但会更用力地对对方好", "scores": {"yujiao": 3, "guard": 1}},
+      {"text": "会反复确认对方的态度", "scores": {"rely": 3, "mine": 1}}
+    ]
+  },
+  {
+    "id": "aochen-3",
+    "text": "你其实很在意，但不太想让人看出来。你会？",
+    "options": [
+      {"text": "开个玩笑带过去", "scores": {"light": 2, "wave": 1}},
+      {"text": "干脆直接承认", "scores": {"gravity": 2, "sober": 1}},
+      {"text": "什么都不说，只是记得更牢", "scores": {"aochen": 3, "deepsea": 1}},
+      {"text": "嘴上说无所谓，行动上很到位", "scores": {"aochen": 2, "guard": 1}}
+    ]
+  },
+  {
+    "id": "sober-3",
+    "text": "你判断一段关系值不值得，通常靠什么？",
+    "options": [
+      {"text": "靠别人怎么说、怎么看", "scores": {"light": 2, "buoyancy": 1}},
+      {"text": "很少判断，先处处看", "scores": {"buoyancy": 2, "light": 1}},
+      {"text": "靠一段时间里对方做过的事", "scores": {"sober": 3, "guard": 1}},
+      {"text": "靠第一眼的直觉", "scores": {"wave": 2, "gravity": 1}}
+    ]
+  },
+  {
+    "id": "guard-3",
+    "text": "你替对方考虑，通常做到哪一步？",
+    "options": [
+      {"text": "会帮，但不提自己费了多少心", "scores": {"guard": 2, "aochen": 1}},
+      {"text": "看关系深浅再决定", "scores": {"wave": 1, "light": 1}},
+      {"text": "提前把事情安排好，不让对方操心", "scores": {"guard": 3, "rely": 1}},
+      {"text": "对方开口了我才帮", "scores": {"sober": 2, "buoyancy": 1}}
+    ]
+  },
+  {
+    "id": "rely-3",
+    "text": "一个人待着的晚上，你更接近哪种状态？",
+    "options": [
+      {"text": "挺享受，不太需要人陪", "scores": {"buoyancy": 3, "sober": 1}},
+      {"text": "会想很多，但不说", "scores": {"deepsea": 2, "moon": 1}},
+      {"text": "会想找个人说两句，但不一定真的发出去", "scores": {"rely": 3, "aochen": 1}},
+      {"text": "会直接找人聊", "scores": {"rely": 2, "gravity": 1}}
+    ]
+  },
+  {
+    "id": "light-3",
+    "text": "一段关系让你觉得有点重的时候，你会？",
+    "options": [
+      {"text": "先忍着，尽量配合", "scores": {"guard": 2, "yujiao": 1}},
+      {"text": "立刻想办法抽身", "scores": {"light": 2, "buoyancy": 1}},
+      {"text": "先在心里往后退半步，但不说", "scores": {"light": 3, "aochen": 1}},
+      {"text": "直接说要一点空间", "scores": {"sober": 2, "buoyancy": 1}}
+    ]
+  },
+  {
+    "id": "gravity-4",
+    "text": "和对方吵架之后，你通常会怎么做？",
+    "options": [
+      {"text": "用开玩笑的方式缓和气氛", "scores": {"light": 2, "wave": 1}},
+      {"text": "主动找对方，必须今天解决", "scores": {"gravity": 3, "guard": 1}},
+      {"text": "先冷静一下，明天再沟通", "scores": {"sober": 2, "aochen": 1}},
+      {"text": "等对方先开口来找我道歉", "scores": {"aochen": 2, "mine": 1}}
+    ]
+  },
+  {
+    "id": "buoyancy-4",
+    "text": "在一段关系里，你最容易做到的是？",
+    "options": [
+      {"text": "制造惊喜和新鲜的感觉", "scores": {"wave": 2, "light": 2}},
+      {"text": "陪伴对方，也照顾对方", "scores": {"guard": 3, "rely": 1}},
+      {"text": "给彼此留足空间和自由", "scores": {"buoyancy": 3, "sober": 1}},
+      {"text": "记住对方的每一个细节", "scores": {"deepsea": 2, "gravity": 1}}
+    ]
+  },
+  {
+    "id": "wave-4",
+    "text": "在关系里，你更希望被怎样理解？",
+    "options": [
+      {"text": "慢慢来，我有自己的节奏", "scores": {"deepsea": 2, "moon": 2}},
+      {"text": "懂我的怪，别想改造我", "scores": {"wave": 3, "sober": 1}},
+      {"text": "知道我在乎你，这就行了", "scores": {"gravity": 2, "rely": 2}},
+      {"text": "不用太懂，陪着我就好", "scores": {"guard": 2, "buoyancy": 1}}
+    ]
+  },
+  {
+    "id": "deepsea-4",
+    "text": "你心里最深的那一个角落，会怎样？",
+    "options": [
+      {"text": "自己其实也不太敢看", "scores": {"yujiao": 2, "aochen": 1}},
+      {"text": "很少让别人真正走进去", "scores": {"deepsea": 3, "moon": 1}},
+      {"text": "只愿意给一个人看到", "scores": {"gravity": 2, "yujiao": 1}},
+      {"text": "希望有人主动来敲一敲", "scores": {"rely": 2, "mine": 2}}
+    ]
+  },
+  {
+    "id": "moon-4",
+    "text": "对方很久没有联系你，你会怎么做？",
+    "options": [
+      {"text": "嘴上不说，心里记一笔", "scores": {"mine": 2, "deepsea": 1}},
+      {"text": "有点失落，但不会说出来", "scores": {"moon": 3, "aochen": 1}},
+      {"text": "主动去找对方问清楚", "scores": {"gravity": 2, "rely": 2}},
+      {"text": "过自己的日子，无所谓", "scores": {"buoyancy": 2, "sober": 2}}
+    ]
+  },
+  {
+    "id": "mine-4",
+    "text": "你会因为一件很小的事突然低落吗？",
+    "options": [
+      {"text": "心里会，但不会表现出来", "scores": {"deepsea": 2, "aochen": 2}},
+      {"text": "会，自己也说不清为什么", "scores": {"mine": 3, "yujiao": 1}},
+      {"text": "偶尔，过一会儿就好了", "scores": {"moon": 2, "buoyancy": 1}},
+      {"text": "很少，我情绪比较稳定", "scores": {"sober": 2, "guard": 2}}
+    ]
+  },
+  {
+    "id": "yujiao-4",
+    "text": "如果是为了留住一个人，你会怎么做？",
+    "options": [
+      {"text": "其实不太会主动挽留", "scores": {"buoyancy": 2, "light": 1}},
+      {"text": "做很多平时不会做的事", "scores": {"yujiao": 3, "rely": 1}},
+      {"text": "先想想这个人值不值得", "scores": {"sober": 2, "aochen": 1}},
+      {"text": "尽量去照顾对方的感受", "scores": {"guard": 2, "gravity": 1}}
+    ]
+  },
+  {
+    "id": "aochen-4",
+    "text": "你的“口是心非”，通常是因为什么？",
+    "options": [
+      {"text": "其实我很少会这样子", "scores": {"sober": 2, "buoyancy": 2}},
+      {"text": "害怕被对方一眼看穿", "scores": {"aochen": 3, "deepsea": 1}},
+      {"text": "想试探一下对方的反应", "scores": {"mine": 2, "rely": 1}},
+      {"text": "已经习惯性地嘴硬了", "scores": {"aochen": 2, "light": 1}}
+    ]
+  },
+  {
+    "id": "sober-4",
+    "text": "当对方情绪很激动的时候，你会？",
+    "options": [
+      {"text": "心里会有点不知所措", "scores": {"deepsea": 2, "moon": 1}},
+      {"text": "等对方说完话再回应", "scores": {"sober": 3, "guard": 1}},
+      {"text": "可能会跟着一起激动", "scores": {"gravity": 2, "mine": 1}},
+      {"text": "先给对方一个拥抱吧", "scores": {"guard": 3, "yujiao": 1}}
+    ]
+  },
+  {
+    "id": "guard-4",
+    "text": "在关系里，你更愿意为对方做什么？",
+    "options": [
+      {"text": "其实不太愿意去改变", "scores": {"buoyancy": 2, "light": 1}},
+      {"text": "改变自己原本的安排", "scores": {"guard": 3, "rely": 1}},
+      {"text": "在原则之内做些让步", "scores": {"sober": 2, "guard": 1}},
+      {"text": "看对方到底值不值得", "scores": {"aochen": 2, "sober": 1}}
+    ]
+  },
+  {
+    "id": "rely-4",
+    "text": "在关系里，你更容易因为什么而安心？",
+    "options": [
+      {"text": "其实我很难真正安心", "scores": {"mine": 2, "deepsea": 1}},
+      {"text": "对方明确地说在乎我", "scores": {"rely": 3, "gravity": 1}},
+      {"text": "自己的事都在正轨上", "scores": {"sober": 2, "buoyancy": 1}},
+      {"text": "对方一直都在我身边", "scores": {"guard": 2, "moon": 1}}
+    ]
+  },
+  {
+    "id": "light-4",
+    "text": "在一段感情里，你怎么看待承诺？",
+    "options": [
+      {"text": "其实不太喜欢被承诺绑住", "scores": {"light": 3, "wave": 1}},
+      {"text": "说过的话就一定要做到", "scores": {"guard": 3, "gravity": 1}},
+      {"text": "可以承诺，但别给太多", "scores": {"sober": 2, "buoyancy": 1}},
+      {"text": "说出来容易，做到却难", "scores": {"aochen": 2, "deepsea": 1}}
+    ]
+  }
+]
