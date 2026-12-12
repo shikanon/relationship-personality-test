@@ -11,8 +11,8 @@ body {
   font-family:
     -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
     "Microsoft YaHei", sans-serif;
-  background: #f6f0fc;
-  color: #3b3448;
+  background: #fff4e7;
+  color: #452d26;
   -webkit-font-smoothing: antialiased;
   line-height: 1.65;
 }
@@ -36,11 +36,11 @@ body {
 .brand-text {
   font-size: 12px;
   letter-spacing: 0.16em;
-  color: #8e86a0;
+  color: #875f50;
 }
 .brand-line {
   height: 1px;
-  background: #e4ddf0;
+  background: #edd3c1;
   margin-top: 10px;
 }
 
@@ -53,7 +53,7 @@ body {
 }
 .home-sub {
   font-size: 12.5px;
-  color: #9a92ac;
+  color: #896452;
   letter-spacing: 0.04em;
   margin: 10px 0 2px;
 }
@@ -75,7 +75,7 @@ body {
 }
 .sys-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(122, 92, 170, 0.1);
+  box-shadow: 0 8px 20px rgba(132, 69, 36, 0.1);
 }
 .sys-dot {
   width: 8px;
@@ -99,7 +99,7 @@ body {
   padding: 16px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(135deg, #8b69be 0%, #ae8edb 100%);
+  background: linear-gradient(135deg, #aa422f 0%, #c35d33 100%);
   color: #fff;
   font-size: 15px;
   letter-spacing: 0.18em;
@@ -116,7 +116,7 @@ body {
 }
 .resume-text {
   font-size: 12.5px;
-  color: #8e86a0;
+  color: #875f50;
   letter-spacing: 0.04em;
   margin-bottom: 10px;
 }
@@ -136,17 +136,17 @@ body {
 .btn-ghost {
   flex: 1;
   padding: 12px;
-  border: 1px solid #e4ddf0;
+  border: 1px solid #edd3c1;
   background: #fff;
   border-radius: 11px;
   font-size: 14px;
   font-family: inherit;
-  color: #6a6078;
+  color: #765346;
   cursor: pointer;
   transition: 0.2s;
 }
 .btn-ghost:hover {
-  background: #f5f0fb;
+  background: #fff0e2;
 }
 /* ============ 加载页 ============ */
 .loading-wrap {
@@ -184,7 +184,7 @@ body {
   width: 56px;
   height: 56px;
   margin: -28px 0 0 -28px;
-  border: 1px solid #e4ddf0;
+  border: 1px solid #edd3c1;
   border-radius: 50%;
   animation: ringPulse 2s ease-in-out infinite;
 }
@@ -220,7 +220,7 @@ body {
 }
 .loading-text {
   font-size: 13px;
-  color: #8e86a0;
+  color: #875f50;
   letter-spacing: 0.12em;
 }
 
@@ -229,10 +229,10 @@ body {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(246, 240, 252, 0.92);
+  background: rgba(255, 244, 231, 0.92);
   backdrop-filter: blur(10px);
   padding: 16px 22px 14px;
-  border-bottom: 1px solid #f0eaf8;
+  border-bottom: 1px solid #f5dfcd;
 }
 .quiz-header-inner {
   max-width: 720px;
@@ -247,16 +247,16 @@ body {
 .quiz-brand {
   font-size: 11.5px;
   letter-spacing: 0.16em;
-  color: #8e86a0;
+  color: #875f50;
 }
 .quiz-count {
   font-size: 12px;
-  color: #8e86a0;
+  color: #875f50;
   letter-spacing: 0.06em;
 }
 .progress-track {
   height: 3px;
-  background: #e9e3f4;
+  background: #efdbca;
   border-radius: 3px;
   overflow: hidden;
 }
@@ -264,7 +264,7 @@ body {
   height: 100%;
   width: 0;
   border-radius: 3px;
-  background: linear-gradient(90deg, #c9b2eb, #8a63b8);
+  background: linear-gradient(90deg, #f6b374, #b74f37);
   transition: width 0.45s cubic-bezier(0.4, 0, 0.2, 1);
 }
 .q-body {
@@ -274,7 +274,7 @@ body {
 }
 .q-index {
   font-size: 12px;
-  color: #b2a9c6;
+  color: #956e5a;
   letter-spacing: 0.18em;
   margin-bottom: 14px;
 }
@@ -290,7 +290,7 @@ body {
   align-items: flex-start;
   gap: 13px;
   padding: 17px 18px;
-  border: 1px solid #e8e1f4;
+  border: 1px solid #efd8c6;
   background: #fff;
   border-radius: 14px;
   margin-bottom: 11px;
@@ -313,8 +313,8 @@ body {
   }
 }
 .opt:hover {
-  border-color: #bda9da;
-  box-shadow: 0 6px 18px rgba(122, 92, 170, 0.08);
+  border-color: #e1a081;
+  box-shadow: 0 6px 18px rgba(132, 69, 36, 0.08);
 }
 .opt:active {
   transform: scale(0.99);
@@ -324,28 +324,28 @@ body {
   width: 23px;
   height: 23px;
   border-radius: 50%;
-  border: 1px solid #dcd4ea;
+  border: 1px solid #ebcbbb;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 11.5px;
-  color: #a69dba;
+  color: #926853;
   margin-top: 1px;
   transition: 0.2s;
 }
 .opt-text {
   font-size: 15px;
   line-height: 1.6;
-  color: #3d3449;
+  color: #472f28;
 }
 .opt.chosen {
-  border-color: #8a63b8;
-  background: #f7f0fd;
-  box-shadow: 0 4px 16px rgba(138, 99, 184, 0.12);
+  border-color: #b74f37;
+  background: #ffebdc;
+  box-shadow: 0 4px 16px rgba(173, 80, 39, 0.12);
 }
 .opt.chosen .opt-letter {
-  background: #8a63b8;
-  border-color: #8a63b8;
+  background: #b74f37;
+  border-color: #b74f37;
   color: #fff;
 }
 .quiz-footer {
@@ -406,7 +406,7 @@ body {
 }
 .result-label {
   font-size: 13px;
-  color: #8e86a0;
+  color: #875f50;
   letter-spacing: 0.2em;
   margin-top: 46px;
 }
@@ -430,14 +430,14 @@ body {
 }
 .result-tag {
   font-size: 15px;
-  color: #6a6078;
+  color: #765346;
   letter-spacing: 0.08em;
   margin-top: 16px;
   animation: riseIn 0.9s 0.12s cubic-bezier(0.2, 0.8, 0.3, 1) both;
 }
 .result-tie {
   font-size: 11.5px;
-  color: #9a92ac;
+  color: #896452;
   letter-spacing: 0.06em;
   margin-top: 8px;
 }
@@ -452,7 +452,7 @@ body {
 }
 .spectrum-caption {
   font-size: 11.5px;
-  color: #9a92ac;
+  color: #896452;
   letter-spacing: 0.04em;
   line-height: 1.7;
   text-align: center;
@@ -472,14 +472,14 @@ body {
 }
 .pct-caption {
   font-size: 12px;
-  color: #a69dba;
+  color: #926853;
   letter-spacing: 0.18em;
   margin-top: 2px;
 }
 .scroll-hint {
   text-align: center;
   font-size: 12.5px;
-  color: #a69dba;
+  color: #926853;
   letter-spacing: 0.14em;
   margin-top: 34px;
   animation: bounce 2.2s ease-in-out infinite;
@@ -500,7 +500,7 @@ body {
 .detail {
   position: relative;
   z-index: 2;
-  background: #f7f4fb;
+  background: #fff9f2;
   padding: 8px 22px 70px;
   max-width: 720px;
   margin: 0 auto;
@@ -511,16 +511,16 @@ body {
 .sec-title {
   font-size: 13px;
   letter-spacing: 0.2em;
-  color: #8e86a0;
+  color: #875f50;
   font-weight: 500;
   margin-bottom: 20px;
   padding-bottom: 12px;
-  border-bottom: 1px solid #e9e3f4;
+  border-bottom: 1px solid #efdbca;
 }
 
 .radar-wrap {
   background: #fff;
-  border: 1px solid #e9e3f4;
+  border: 1px solid #efdbca;
   border-radius: 18px;
   padding: 20px 12px;
   display: flex;
@@ -535,7 +535,7 @@ body {
 }
 .sub-card {
   background: #fff;
-  border: 1px solid #e9e3f4;
+  border: 1px solid #efdbca;
   border-radius: 16px;
   padding: 18px 16px;
   position: relative;
@@ -553,7 +553,7 @@ body {
 .sub-label {
   font-size: 11px;
   letter-spacing: 0.18em;
-  color: #a69dba;
+  color: #926853;
 }
 .sub-name {
   font-size: 17px;
@@ -564,7 +564,7 @@ body {
 }
 .sub-pct {
   font-size: 12.5px;
-  color: #8e86a0;
+  color: #875f50;
   margin-top: 4px;
   letter-spacing: 0.06em;
 }
@@ -580,15 +580,15 @@ body {
   letter-spacing: 0.05em;
 }
 .score-top .n {
-  color: #3d3449;
+  color: #472f28;
   font-weight: 500;
 }
 .score-top .v {
-  color: #8e86a0;
+  color: #875f50;
 }
 .score-track {
   height: 6px;
-  background: #f1ecf9;
+  background: #f8ecdf;
   border-radius: 6px;
   overflow: hidden;
 }
@@ -601,7 +601,7 @@ body {
 
 .ana-block {
   background: #fff;
-  border: 1px solid #e9e3f4;
+  border: 1px solid #efdbca;
   border-radius: 16px;
   padding: 20px 18px;
   margin-bottom: 13px;
@@ -626,15 +626,15 @@ body {
 }
 .ana-role {
   font-size: 11px;
-  color: #b2a9c6;
+  color: #956e5a;
   letter-spacing: 0.12em;
   margin-left: auto;
 }
 .ana-badge {
   font-size: 11px;
   color: var(--c);
-  border: 1px solid #e6dff2;
-  background: #faf7fe;
+  border: 1px solid #f3d8c2;
+  background: #fff6ec;
   border-radius: 20px;
   padding: 3px 9px;
   letter-spacing: 0.05em;
@@ -642,11 +642,11 @@ body {
 .ana-text {
   font-size: 14px;
   line-height: 1.85;
-  color: #4a4159;
+  color: #543b31;
 }
 .gloss {
   background: #fff;
-  border: 1px solid #e9e3f4;
+  border: 1px solid #efdbca;
   border-radius: 14px;
   padding: 15px 16px;
   margin-bottom: 10px;
@@ -661,7 +661,7 @@ body {
 .gloss p {
   font-size: 13px;
   line-height: 1.8;
-  color: #5b5269;
+  color: #6c5145;
 }
 
 .pair-grid {
@@ -671,7 +671,7 @@ body {
 }
 .pair-card {
   background: #fff;
-  border: 1px solid #e9e3f4;
+  border: 1px solid #efdbca;
   border-radius: 16px;
   padding: 18px 15px;
 }
@@ -681,8 +681,8 @@ body {
   letter-spacing: 0.14em;
   padding: 3px 9px;
   border-radius: 20px;
-  background: #f2edfa;
-  color: #8a809c;
+  background: #fdebe0;
+  color: #865e50;
 }
 .pair-card.best .pair-badge {
   background: rgba(60, 160, 120, 0.1);
@@ -690,30 +690,30 @@ body {
 }
 .pair-card.worst .pair-badge {
   background: rgba(200, 90, 110, 0.1);
-  color: #b06380;
+  color: #ac4e48;
 }
 .pair-name {
   font-size: 17px;
   font-weight: 600;
   margin-top: 11px;
   letter-spacing: 0.05em;
-  color: #3b3448;
+  color: #452d26;
 }
 .pair-pct {
   font-size: 12px;
-  color: #8e86a0;
+  color: #875f50;
   margin-top: 6px;
   letter-spacing: 0.06em;
 }
 .pair-slogan {
   font-size: 12.5px;
-  color: #6a6078;
+  color: #765346;
   line-height: 1.7;
   margin-top: 9px;
 }
 .pair-note {
   font-size: 11.5px;
-  color: #b2a9c6;
+  color: #956e5a;
   text-align: center;
   margin-top: 16px;
   letter-spacing: 0.04em;
@@ -726,14 +726,14 @@ body {
 }
 .sw-card {
   background: #fff;
-  border: 1px solid #e9e3f4;
+  border: 1px solid #efdbca;
   border-radius: 16px;
   padding: 18px 16px;
 }
 .sw-card h4 {
   font-size: 12.5px;
   letter-spacing: 0.16em;
-  color: #8e86a0;
+  color: #875f50;
   font-weight: 500;
   margin-bottom: 13px;
 }
@@ -743,7 +743,7 @@ body {
 .sw-card li {
   font-size: 13px;
   line-height: 1.75;
-  color: #4a4159;
+  color: #543b31;
   padding-left: 14px;
   position: relative;
   margin-bottom: 9px;
@@ -756,23 +756,23 @@ body {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: #d4cbe6;
+  background: #e7c6b0;
 }
 .sw-card.strong li::before {
   background: #6e9e88;
 }
 .sw-card.blind li::before {
-  background: #b37792;
+  background: #ba6252;
 }
 
 .overall-text {
   background: #fff;
-  border: 1px solid #e9e3f4;
+  border: 1px solid #efdbca;
   border-radius: 16px;
   padding: 20px 18px;
   font-size: 14px;
   line-height: 1.9;
-  color: #4a4159;
+  color: #543b31;
 }
 
 .disclaimer {
@@ -780,7 +780,7 @@ body {
   max-width: 420px;
   font-size: 11.5px;
   line-height: 1.85;
-  color: #9a93a6;
+  color: #846554;
   text-align: left;
   letter-spacing: 0.01em;
   padding: 0 4px 30px;
@@ -791,18 +791,18 @@ body {
   padding: 16px;
   border: 0;
   border-radius: 14px;
-  background: linear-gradient(135deg, #8a63b8, #b07e9e);
+  background: linear-gradient(135deg, #b74f37, #b7524c);
   color: #ffffff;
   font-size: 15px;
   letter-spacing: 0.14em;
   font-family: inherit;
   cursor: pointer;
-  box-shadow: 0 8px 20px rgba(120, 80, 160, 0.28);
+  box-shadow: 0 8px 20px rgba(156, 68, 31, 0.28);
   transition: 0.2s;
 }
 .btn-shot:hover {
   transform: translateY(-1px);
-  box-shadow: 0 10px 24px rgba(120, 80, 160, 0.34);
+  box-shadow: 0 10px 24px rgba(156, 68, 31, 0.34);
 }
 .btn-shot:disabled {
   opacity: 0.6;
@@ -817,7 +817,7 @@ body {
   border: none;
   align-items: center;
   justify-content: center;
-  background: #171021;
+  background: #291914;
   padding: 22px 20px;
   overflow: auto;
 }
@@ -845,7 +845,7 @@ body {
 }
 .shot-tip {
   margin: 10px 0 14px;
-  color: #d9ccec;
+  color: #f7d7bb;
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0.04em;
@@ -857,7 +857,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 12px;
   background: transparent;
-  color: #f0e8f9;
+  color: #fff1df;
   font-size: 14px;
   font-family: inherit;
   letter-spacing: 0.14em;
@@ -875,10 +875,10 @@ body {
   width: 100%;
   margin-top: 0;
   padding: 16px;
-  border: 1px solid #dcd4ea;
+  border: 1px solid #ebcbbb;
   border-radius: 14px;
   background: #fff;
-  color: #3d3449;
+  color: #472f28;
   font-size: 14.5px;
   letter-spacing: 0.14em;
   cursor: pointer;
@@ -886,8 +886,8 @@ body {
   transition: 0.2s;
 }
 .btn-restart:hover {
-  background: #f5f0fb;
-  border-color: #beb2d5;
+  background: #fff0e2;
+  border-color: #e3a88a;
 }
 
 @media (max-width: 400px) {
@@ -932,18 +932,18 @@ body {
 .page {
   background: radial-gradient(
     100% 45% at 50% 0%,
-    #f1e7fb 0%,
-    #f6f0fc 60%,
-    #f7f3fd 100%
+    #ffdfc8 0%,
+    #fff4e7 60%,
+    #fff9f1 100%
   );
 }
 
 .result-hero {
   background: radial-gradient(
     130% 85% at 50% 0%,
-    #efe4fa 0%,
-    #f7f1fd 52%,
-    #f7f4fb 100%
+    #ffe1c9 0%,
+    #fff3e4 52%,
+    #fff9f2 100%
   );
 }
 
@@ -955,10 +955,10 @@ body {
   cursor: pointer;
   text-align: center;
   font-size: 12px;
-  color: #8e86a0;
+  color: #875f50;
   letter-spacing: 0.1em;
   padding: 14px;
-  border: 1px dashed #e0d7ef;
+  border: 1px dashed #e8c8ac;
   border-radius: 12px;
   background: #fff;
 }
@@ -975,10 +975,10 @@ body {
   list-style: none;
   cursor: pointer;
   font-size: 11.5px;
-  color: #8e86a0;
+  color: #875f50;
   letter-spacing: 0.22em;
   padding: 12px 0;
-  border-top: 1px solid #ede7f6;
+  border-top: 1px solid #f1decd;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -990,7 +990,7 @@ body {
   content: "展开";
   font-size: 11px;
   letter-spacing: 0.1em;
-  color: #a69dba;
+  color: #926853;
 }
 .gloss-fold[open] summary::after {
   content: "收起";
@@ -1003,7 +1003,7 @@ body {
 .pair-card,
 .sw-card,
 .overall-text {
-  box-shadow: 0 2px 10px rgba(122, 92, 170, 0.05);
+  box-shadow: 0 2px 10px rgba(132, 69, 36, 0.05);
 }
 
 /* 原生按钮、键盘操作与小屏适配 */
@@ -1015,7 +1015,7 @@ button:focus-visible,
 summary:focus-visible,
 a:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid #715396;
+  outline: 3px solid #9b452d;
   outline-offset: 3px;
 }
 [tabindex="-1"]:focus {
@@ -1048,7 +1048,7 @@ textarea:focus-visible {
 .storage-note,
 .manual {
   font-size: 13px;
-  color: #6a6078;
+  color: #765346;
   margin-top: 12px;
   text-align: center;
 }
@@ -1057,9 +1057,9 @@ textarea:focus-visible {
   width: 100%;
   padding: 10px;
   margin-top: 8px;
-  border: 1px solid #e4ddf0;
+  border: 1px solid #edd3c1;
   border-radius: 10px;
-  color: #3b3448;
+  color: #452d26;
   font: inherit;
 }
 .scroll-hint {
@@ -1163,7 +1163,7 @@ textarea:focus-visible {
 @media (prefers-contrast: more) {
   .page,
   .page * {
-    --c: #513c6e;
+    --c: #68311e;
   }
   .sys-name,
   .ana-name,
@@ -1186,12 +1186,12 @@ textarea:focus-visible {
   .pct-caption,
   .resume-text,
   .loading-text {
-    color: #4b4059;
+    color: #4b3027;
   }
   .btn-start,
   .btn-shot,
   .opt.chosen .opt-letter {
-    background: #5e3f87;
+    background: #803a26;
     color: #fff;
   }
 }
